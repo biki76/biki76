@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="180" viewBox="0 0 424 180" role="img" aria-label="NihonSync">
+  <defs>
+    <linearGradient id="bg-nihonsync" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141722"/>
+      <stop offset="100%" stop-color="#11131C"/>
+    </linearGradient>
+    <radialGradient id="au-nihonsync" cx="90%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#D4A359" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D4A359" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sh-nihonsync" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cl-nihonsync"><rect x="1" y="1" width="422" height="178" rx="15"/></clipPath>
+  </defs>
+  <style>
+    .sw-nihonsync { animation: swnihonsync 7.2s ease-in-out 0.38s infinite; }
+    @keyframes swnihonsync { 0%, 76% { transform: translateX(-200px); } 100% { transform: translateX(520px); } }
+    @media (prefers-reduced-motion: reduce) { .sw-nihonsync { animation: none; opacity: 0; } }
+  </style>
+  <g clip-path="url(#cl-nihonsync)">
+    <rect width="424" height="180" fill="url(#bg-nihonsync)"/>
+    <rect width="424" height="180" fill="url(#au-nihonsync)"/>
+    <rect x="0" y="0" width="424" height="2.2" fill="#D4A359" opacity="0.85"/>
+    <rect class="sw-nihonsync" x="0" y="0" width="130" height="180" fill="url(#sh-nihonsync)" transform="skewX(-20)"/>
+
+    <g transform="translate(22, 19)">
+      <rect width="182" height="21" rx="10.5" fill="#D4A359" fill-opacity="0.12" stroke="#D4A359" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="11" cy="10.5" r="2.8" fill="#D4A359">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.38s" repeatCount="indefinite"/>
+      </circle>
+      <text x="20" y="14" fill="#D4A359" font-size="9" font-weight="800" letter-spacing="0.9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">ANDROID APK · 100% FREE</text>
+    </g>
+    
+
+    <g transform="translate(374, 48)">
+      <rect x="-22" y="-22" width="44" height="44" rx="11" fill="#191D2B" stroke="#343B54" stroke-width="1.1"/>
+      <text x="0" y="8" text-anchor="middle" fill="#F4F3EF" font-size="22" font-weight="900" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">同</text>
+    </g>
+
+    <text x="22" y="74" fill="#F4F3EF" font-size="21" font-weight="900" letter-spacing="0.2" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">NihonSync</text>
+    <text x="22" y="99" fill="#949BB0" font-size="12" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">100% offline, ad-free JLPT N5 app for</text>
+    <text x="22" y="117" fill="#949BB0" font-size="12" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Bengali speakers with Kana charts, 100+ Kanji stroke tracing, 25 lessons &amp; SRS.</text>
+
+    
+      <g transform="translate(22, 136)">
+        <rect width="96" height="23" rx="6" fill="#191D2B" stroke="#24293B" stroke-width="1"/>
+        <text x="48.0" y="15" text-anchor="middle" fill="#F4F3EF" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Android APK</text>
+      </g>
+      <g transform="translate(125, 136)">
+        <rect width="68" height="23" rx="6" fill="#191D2B" stroke="#24293B" stroke-width="1"/>
+        <text x="33.8" y="15" text-anchor="middle" fill="#F4F3EF" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Offline</text>
+      </g>
+      <g transform="translate(200, 136)">
+        <rect width="56" height="23" rx="6" fill="#191D2B" stroke="#24293B" stroke-width="1"/>
+        <text x="28.0" y="15" text-anchor="middle" fill="#F4F3EF" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">বাংলা</text>
+      </g>
+    <text x="398" y="152" text-anchor="end" fill="#636B84" font-size="13" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">↗</text>
+  </g>
+  <rect x="1" y="1" width="422" height="178" rx="15" fill="none" stroke="#343B54" stroke-width="1.1"/>
+</svg>

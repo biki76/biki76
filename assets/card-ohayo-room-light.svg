@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="180" viewBox="0 0 424 180" role="img" aria-label="Ohayo Room">
+  <defs>
+    <linearGradient id="bg-ohayoroom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3F0EA"/>
+    </linearGradient>
+    <radialGradient id="au-ohayoroom" cx="90%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sh-ohayoroom" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cl-ohayoroom"><rect x="1" y="1" width="422" height="178" rx="15"/></clipPath>
+  </defs>
+  <style>
+    .sw-ohayoroom { animation: swohayoroom 7.2s ease-in-out 1.90s infinite; }
+    @keyframes swohayoroom { 0%, 76% { transform: translateX(-200px); } 100% { transform: translateX(520px); } }
+    @media (prefers-reduced-motion: reduce) { .sw-ohayoroom { animation: none; opacity: 0; } }
+  </style>
+  <g clip-path="url(#cl-ohayoroom)">
+    <rect width="424" height="180" fill="url(#bg-ohayoroom)"/>
+    <rect width="424" height="180" fill="url(#au-ohayoroom)"/>
+    <rect x="0" y="0" width="424" height="2.2" fill="#FBBF24" opacity="0.85"/>
+    <rect class="sw-ohayoroom" x="0" y="0" width="130" height="180" fill="url(#sh-ohayoroom)" transform="skewX(-20)"/>
+
+    <g transform="translate(22, 19)">
+      <rect width="162" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="11" cy="10.5" r="2.8" fill="#FBBF24">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.90s" repeatCount="indefinite"/>
+      </circle>
+      <text x="20" y="14" fill="#FBBF24" font-size="9" font-weight="800" letter-spacing="0.9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">DAILY COMPANION · TS</text>
+    </g>
+    
+
+    <g transform="translate(374, 48)">
+      <rect x="-22" y="-22" width="44" height="44" rx="11" fill="#F5F2EC" stroke="#CFC8B8" stroke-width="1.1"/>
+      <text x="0" y="8" text-anchor="middle" fill="#14161D" font-size="22" font-weight="900" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">朝</text>
+    </g>
+
+    <text x="22" y="74" fill="#14161D" font-size="21" font-weight="900" letter-spacing="0.2" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Ohayo Room</text>
+    <text x="22" y="99" fill="#52586A" font-size="12" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Bite-sized daily Japanese study room built</text>
+    <text x="22" y="117" fill="#52586A" font-size="12" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">in TypeScript for morning warmups, focus sessions &amp; habit momentum.</text>
+
+    
+      <g transform="translate(22, 136)">
+        <rect width="89" height="23" rx="6" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="1"/>
+        <text x="44.5" y="15" text-anchor="middle" fill="#14161D" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">TypeScript</text>
+      </g>
+      <g transform="translate(118, 136)">
+        <rect width="96" height="23" rx="6" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="1"/>
+        <text x="48.0" y="15" text-anchor="middle" fill="#14161D" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Daily Study</text>
+      </g>
+      <g transform="translate(221, 136)">
+        <rect width="68" height="23" rx="6" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="1"/>
+        <text x="33.8" y="15" text-anchor="middle" fill="#14161D" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Web App</text>
+      </g>
+    <text x="398" y="152" text-anchor="end" fill="#7E8496" font-size="13" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">↗</text>
+  </g>
+  <rect x="1" y="1" width="422" height="178" rx="15" fill="none" stroke="#CFC8B8" stroke-width="1.1"/>
+</svg>

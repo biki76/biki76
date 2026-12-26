@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="180" viewBox="0 0 424 180" role="img" aria-label="JLPT Deals Bot">
+  <defs>
+    <linearGradient id="bg-jlptdealsbot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3F0EA"/>
+    </linearGradient>
+    <radialGradient id="au-jlptdealsbot" cx="90%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sh-jlptdealsbot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cl-jlptdealsbot"><rect x="1" y="1" width="422" height="178" rx="15"/></clipPath>
+  </defs>
+  <style>
+    .sw-jlptdealsbot { animation: swjlptdealsbot 7.2s ease-in-out 0.00s infinite; }
+    @keyframes swjlptdealsbot { 0%, 76% { transform: translateX(-200px); } 100% { transform: translateX(520px); } }
+    @media (prefers-reduced-motion: reduce) { .sw-jlptdealsbot { animation: none; opacity: 0; } }
+  </style>
+  <g clip-path="url(#cl-jlptdealsbot)">
+    <rect width="424" height="180" fill="url(#bg-jlptdealsbot)"/>
+    <rect width="424" height="180" fill="url(#au-jlptdealsbot)"/>
+    <rect x="0" y="0" width="424" height="2.2" fill="#10B981" opacity="0.85"/>
+    <rect class="sw-jlptdealsbot" x="0" y="0" width="130" height="180" fill="url(#sh-jlptdealsbot)" transform="skewX(-20)"/>
+
+    <g transform="translate(22, 19)">
+      <rect width="155" height="21" rx="10.5" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="11" cy="10.5" r="2.8" fill="#10B981">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+      <text x="20" y="14" fill="#10B981" font-size="9" font-weight="800" letter-spacing="0.9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">AUTOMATION · PYTHON</text>
+    </g>
+    
+
+    <g transform="translate(374, 48)">
+      <rect x="-22" y="-22" width="44" height="44" rx="11" fill="#F5F2EC" stroke="#CFC8B8" stroke-width="1.1"/>
+      <text x="0" y="8" text-anchor="middle" fill="#14161D" font-size="22" font-weight="900" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">報</text>
+    </g>
+
+    <text x="22" y="74" fill="#14161D" font-size="21" font-weight="900" letter-spacing="0.2" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">JLPT Deals Bot</text>
+    <text x="22" y="99" fill="#52586A" font-size="12" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">Lightweight Python automation bot tracking</text>
+    <text x="22" y="117" fill="#52586A" font-size="12" font-weight="500" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', sans-serif">and delivering curated JLPT study deals &amp; resource updates.</text>
+
+    
+      <g transform="translate(22, 136)">
+        <rect width="61" height="23" rx="6" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="1"/>
+        <text x="30.3" y="15" text-anchor="middle" fill="#14161D" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Python</text>
+      </g>
+      <g transform="translate(90, 136)">
+        <rect width="89" height="23" rx="6" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="1"/>
+        <text x="44.5" y="15" text-anchor="middle" fill="#14161D" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Automation</text>
+      </g>
+      <g transform="translate(186, 136)">
+        <rect width="56" height="23" rx="6" fill="#F5F2EC" stroke="#E4DFD5" stroke-width="1"/>
+        <text x="28.0" y="15" text-anchor="middle" fill="#14161D" font-size="9.8" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">Bot</text>
+      </g>
+    <text x="398" y="152" text-anchor="end" fill="#7E8496" font-size="13" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">↗</text>
+  </g>
+  <rect x="1" y="1" width="422" height="178" rx="15" fill="none" stroke="#CFC8B8" stroke-width="1.1"/>
+</svg>
